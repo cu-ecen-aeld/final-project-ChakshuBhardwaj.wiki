@@ -24,7 +24,7 @@ Yocto repository is hosted [here](https://github.com/cu-ecen-aeld/final-project-
 Application repository is hosted [here](https://github.com/ChakshuBhardwaj/MediaPlayerApp.git).
 
 # Schedule Page
-[Here](https://github.com/cu-ecen-aeld/final-project-ChakshuBhardwaj/projects?query=is%3Aopen) is the schedule page.
+[Here](https://github.com/users/ChakshuBhardwaj/projects/1/views/1) is the schedule page.
 
 
 
