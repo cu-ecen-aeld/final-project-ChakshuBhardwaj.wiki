@@ -2,7 +2,7 @@
 This page provides an overview of Chakshu Bhardwaj's contribution to the AESD Final Project.
 
 # Video Outline
-<Link to video>
+[Here](https://drive.google.com/file/d/1mTBDUdWgdez6VClXX4S6u-3HuIPUhxfO/view?usp=sharing) is the link to the video.
 
 The video demonstrates:
 
