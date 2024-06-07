@@ -29,5 +29,8 @@ I will be taking on this project on my own and I do not have any other members.
 # Schedule Page
 [Here](https://github.com/users/ChakshuBhardwaj/projects/1/views/1) is the schedule page.
 
+# Student Video Demos
+The video demo page can be found [here](https://github.com/cu-ecen-aeld/final-project-ChakshuBhardwaj/wiki/Chakshu-Bhardwaj-Final-Project-Video)
+
 
 
